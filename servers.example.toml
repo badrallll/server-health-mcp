@@ -1,0 +1,13 @@
+# Copy to servers.toml and fill in your own servers. servers.toml is git-ignored.
+# Only names listed here are reachable. Auth is your SSH key via ssh-agent; passwords are never used.
+
+[servers.web-1]
+host = "203.0.113.10"   # documentation IP, replace with yours
+user = "ubuntu"
+note = "Public web server."
+
+[servers.office-box]
+host = "192.168.1.20"
+user = "admin"
+port = 22
+note = "Only reachable from the office network."

@@ -1,0 +1,4 @@
+servers.toml
+known_hosts
+__pycache__/
+.venv/
